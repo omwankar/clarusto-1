@@ -1,0 +1,28 @@
+node_modules/
+
+.next/
+out/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# Build cache
+.cache/
